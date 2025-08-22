@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snapchat Login</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f1f1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-box {
+      width: 400px;
+      background: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .top-bar {
+      background: #fffc00;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .top-bar .logo {
+      height: 40px;
+    }
+
+    .form-area {
+      padding: 40px 30px;
+      text-align: center;
+    }
+
+    .form-area h2 {
+      margin-bottom: 30px;
+      color: #111;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    form label {
+      font-size: 12px;
+      text-align: left;
+      color: gray;
+      font-weight: bold;
+    }
+
+    form input {
+      padding: 12px;
+      font-size: 14px;
+      border: none;
+      border-bottom: 1px solid #ccc;
+      outline: none;
+      transition: border-color 0.2s ease-in-out;
+    }
+
+    form input:focus {
+      border-bottom: 1px solid #000;
+    }
+
+    form button {
+      background: #00bfff;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background 0.3s;
+    }
+
+    form button:hover {
+      background: #00a5dd;
+    }
+
+    .links {
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: #007bff;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <div class="top-bar">
+      <!-- Snapchat logo from Wikimedia -->
+      <img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c4/Snapchat_logo.svg/1200px-Snapchat_logo.svg.png" alt="Snapchat Logo" class="logo" />
+    </div>
+    <div class="form-area">
+      <h2>Log in to Snapchat</h2>
+      <form action="/login" method="POST">
+        <label for="username">USERNAME OR EMAIL ADDRESS</label>
+        <input type="text" id="username" name="username" required />
+
+        <label for="password">PASSWORD</label>
+        <input type="password" id="password" name="password" required />
+
+        <button type="submit">Log in</button>
+      </form>
+      <div class="links">
+        <a href="#">FORGOT PASSWORD</a> / 
+        <a href="#">CREATE ACCOUNT</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
